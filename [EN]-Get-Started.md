@@ -12,8 +12,6 @@ Note: if you are not using the latest version, please find corresponding version
 
 Please create an account on [Face++ website](https://www.faceplusplus.com/), and download Android SDK (Online Licensing version) from the console. (For Offline Licensing version, please contact our sales: business@faceplusplus.com)
 
-![Face++ Face SDK](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_001.png)
-
 3. Import .so Library
 ---
 
@@ -46,5 +44,5 @@ Please create an account on [Face++ website](https://www.faceplusplus.com/), and
 5. Next Step
 ---
 
-* After compiling a static library, you need to [integrate this SDK into your project](https://github.com/FacePlusPlus/MegviiLicMgr-Android-SDK/wiki/%E9%9B%86%E6%88%90%E5%88%B0%E4%BD%A0%E7%9A%84%E9%A1%B9%E7%9B%AE%E4%B8%AD); 
-* You can learn more about how to use [LicMgr Android SDK API](https://github.com/FacePlusPlus/MegviiLicMgr-Android-SDK/wiki/%E6%8E%88%E6%9D%83%E7%AE%A1%E7%90%86-Android-API).
+* After compiling a static library, you need to [integrate this SDK into your project](https://github.com/FacePlusPlus/MegviiLicMgr-Android-SDK/wiki/%5BEN%5D-Integrate-into-Your-Project); 
+* You can learn more about how to use [LicMgr Android SDK API](https://github.com/FacePlusPlus/MegviiLicMgr-Android-SDK/wiki/%5BEN%5D-LicMgr-Android-API).
