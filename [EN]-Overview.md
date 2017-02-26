@@ -10,7 +10,7 @@
 
 * Certain understanding of Android programming and NDK is required for using SDK interfaces of this project;
 * Also as an Android Studio project, this project can be used to export aar file, or jar + *.so files for Eclipse users;
-* [Online Licensing version](https://github.com) of SDK (aar or jar file) can be found in release version of this Git Repo as well.
+* [Online Licensing version](https://github.com/FacePlusPlus/MegviiLicMgr-Android-SDK/releases) of SDK (aar or jar file) can be found in release version of this Git Repo as well.
 
 3. SDK Compatibility
 ===
